@@ -1,0 +1,85 @@
+<svg width="800" height="950" viewBox="0 0 800 950" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="950" fill="#0d1117" />
+
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#00e5ff" />
+    </marker>
+    <style>
+      .label { font-family: 'Courier New', Courier, monospace; font-size: 14px; fill: #00e5ff; font-weight: bold; }
+      .desc { font-family: 'Courier New', Courier, monospace; font-size: 12px; fill: #00e5ff; opacity: 0.8; }
+      .node-rect { fill: rgba(0, 229, 255, 0.05); stroke: #00e5ff; stroke-width: 1.5; rx: 8; ry: 8; }
+      .line { stroke: #00e5ff; stroke-width: 1.5; fill: none; }
+    </style>
+  </defs>
+
+  <g transform="translate(300, 40)">
+    <rect width="200" height="60" class="node-rect" />
+    <text x="100" y="25" text-anchor="middle" class="label">DOMContentLoaded</text>
+    <text x="100" y="45" text-anchor="middle" class="desc">HTML 與資源載入完成</text>
+  </g>
+
+  <g transform="translate(300, 150)">
+    <rect width="200" height="60" class="node-rect" />
+    <text x="100" y="25" text-anchor="middle" class="label">init()</text>
+    <text x="100" y="45" text-anchor="middle" class="desc">初始化日曆與 SortableJS</text>
+  </g>
+
+  <g transform="translate(300, 260)">
+    <rect width="200" height="60" class="node-rect" />
+    <text x="100" y="25" text-anchor="middle" class="label">State Management</text>
+    <text x="100" y="45" text-anchor="middle" class="desc">管理任務列表與優先級</text>
+  </g>
+
+  <g transform="translate(300, 370)">
+    <rect width="200" height="60" class="node-rect" />
+    <text x="100" y="25" text-anchor="middle" class="label">renderTasks()</text>
+    <text x="100" y="45" text-anchor="middle" class="desc">渲染清單與滑動手勢綁定</text>
+  </g>
+
+  <g transform="translate(300, 480)">
+    <rect width="200" height="60" class="node-rect" />
+    <text x="100" y="25" text-anchor="middle" class="label">addTask() / editTask()</text>
+    <text x="100" y="45" text-anchor="middle" class="desc">處理使用者 CRUD 操作</text>
+  </g>
+
+  <g transform="translate(300, 590)">
+    <rect width="200" height="60" class="node-rect" />
+    <text x="100" y="25" text-anchor="middle" class="label">startFocus()</text>
+    <text x="100" y="45" text-anchor="middle" class="desc">25分鐘專注番茄鐘邏輯</text>
+  </g>
+
+  <g transform="translate(300, 700)">
+    <rect width="200" height="60" class="node-rect" />
+    <text x="100" y="25" text-anchor="middle" class="label">updateStats()</text>
+    <text x="100" y="45" text-anchor="middle" class="desc">計算進度條與完成率</text>
+  </g>
+
+  <g transform="translate(300, 810)">
+    <rect width="200" height="60" class="node-rect" />
+    <text x="100" y="25" text-anchor="middle" class="label">Export Module</text>
+    <text x="100" y="45" text-anchor="middle" class="desc">匯出 Markdown 執行報告</text>
+  </g>
+
+  <g transform="translate(50, 260)">
+    <rect width="180" height="60" class="node-rect" stroke-dasharray="4" />
+    <text x="90" y="25" text-anchor="middle" class="label">localStorage</text>
+    <text x="90" y="45" text-anchor="middle" class="desc">持久化儲存任務資料</text>
+  </g>
+
+  <g transform="translate(570, 150)">
+    <rect width="180" height="60" class="node-rect" stroke-dasharray="4" />
+    <text x="90" y="25" text-anchor="middle" class="label">Flatpickr / Sortable</text>
+    <text x="90" y="45" text-anchor="middle" class="desc">日期選取與拖拽排序</text>
+  </g>
+
+  <path d="M400,100 V150" class="line" marker-end="url(#arrowhead)" />
+  <path d="M400,210 V260" class="line" marker-end="url(#arrowhead)" />
+  <path d="M400,320 V370" class="line" marker-end="url(#arrowhead)" />
+  <path d="M400,430 V480" class="line" marker-end="url(#arrowhead)" />
+  <path d="M400,540 V590" class="line" marker-end="url(#arrowhead)" />
+  <path d="M400,650 V700" class="line" marker-end="url(#arrowhead)" />
+  <path d="M400,760 V810" class="line" marker-end="url(#arrowhead)" />
+
+  <path d="M300,290 H230" class="line" marker-end="url(#arrowhead)" /> <path d="M500,180 H570" class="line" marker-end="url(#arrowhead)" /> <path d="M300,730 H140 V320" class="line" stroke-dasharray="5" marker-end="url(#arrowhead)" />
+</svg>

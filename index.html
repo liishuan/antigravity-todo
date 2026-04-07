@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="all.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" type="text/css" href="https://npmcdn.com/flatpickr/dist/themes/dark.css">
+    <meta property="og:title" content="To Do List">
+    <meta property="og:description" content="focus, discipline, consistency and execute">
+    <!--  放入這三行開始 -->
+    <link rel="icon" type="image/png" href="./icon.png">
+    <link rel="apple-touch-icon" href="./icon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./icon.png">
+    <!--  放入這三行結束 -->
+
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+
+    <div class="container container-responsive">
+        <header>
+            <div class="brand">
+                <div class="mantra">
+                    <span>FOCUS</span>
+                    <span class="dot">•</span>
+                    <span>DISCIPLINE</span>
+                    <span class="dot">•</span>
+                    <span>CONSISTENCY</span>
+                </div>
+                <h1>EXECUTE</h1>
+            </div>
+            <div class="stats-box glass-mono">
+                <div class="stats-info">
+                    <span id="completedCount">0</span> / <span id="totalCount">0</span>
+                </div>
+                <div class="progress-bar-container">
+                    <div id="progressBar" class="progress-bar"></div>
+                </div>
+            </div>
+        </header>
+
+        <section class="calendar-section glass-mono">
+            <input type="text" id="inlineCalendar" style="display:none;">
+        </section>
+
+        <section class="input-section glass-mono">
+            <div class="input-main-row">
+                <input type="text" id="taskInput" placeholder="WHAT IS YOUR NEXT TASK?" autocomplete="off">
+                <button id="addBtn">+</button>
+            </div>
+
+            <div class="input-sub-row">
+                <div class="control-group">
+                    <label>PRIORITY</label>
+                    <div class="priority-selector" id="prioritySelector">
+                        <button type="button" data-priority="High" class="priority-option high">High</button>
+                        <button type="button" data-priority="Medium" class="priority-option medium">Medium</button>
+                        <button type="button" data-priority="Low" class="priority-option low active">Low</button>
+                    </div>
+                </div>
+
+                <div class="control-group date-group">
+                    <label>DATE</label>
+                    <input type="date" id="taskDate">
+                </div>
+            </div>
+        </section>
+
+        <main class="todo-list-container">
+            <div class="list-header">
+                <h2>MISSION QUEUE</h2>
+                <div class="list-actions">
+                    <button id="exportBtn" class="text-btn">EXPORT MD</button>
+                    <button id="showAllBtn" class="text-btn inactive-btn">VIEW ALL</button>
+                    <button id="clearAll" class="text-btn">DESTROY ALL</button>
+                </div>
+            </div>
+            <ul id="todoList">
+                <!-- Tasks will be injected here. English priorities as requested -->
+            </ul>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@latest/Sortable.min.js"></script>
+    <script src="all.js"></script>
+</body>
+
+</html>
